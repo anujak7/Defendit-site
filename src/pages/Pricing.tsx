@@ -24,7 +24,7 @@ const Pricing = () => {
   };
 
   return (
-    <SitePageLayout title="Pricing / Request a Quote" description="Pricing is shared after the product or service scope is understood. SaaS subscriptions, direct Defendit services and independent-provider services have different commercial and payment arrangements." ownerReview>
+    <SitePageLayout title="Pricing / Request a Quote" description="Pricing is shared after the product or service scope is understood. SaaS subscriptions, direct Defendit services and independent-provider services have different commercial and payment arrangements.">
       <div className="grid gap-6 md:grid-cols-2">
         <section className="rounded-2xl border border-neutral-800 bg-neutral-950 p-7">
           <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-neutral-400">Flow A · Direct payments</p>
@@ -32,11 +32,11 @@ const Pricing = () => {
           <p>Applies to Defendit SaaS subscriptions and security services supplied directly by Defendit. Prices, taxes, billing and renewal conditions are stated in the applicable quote, order or subscription terms.</p>
           <p className="mt-4 text-sm text-neutral-500">No checkout or payment collection is enabled on this website. Payment can be requested only after scope and terms are confirmed.</p>
         </section>
-        <section className="rounded-2xl border border-amber-700/60 bg-amber-950/20 p-7">
-          <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-amber-200">Flow B · Independent providers</p>
+        <section className="rounded-2xl border border-neutral-800 bg-neutral-950 p-7">
+          <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-neutral-400">Flow B · Independent providers</p>
           <h2 className="mb-3 text-white">Third-party service collections and settlements</h2>
           <p className="text-neutral-300">If an independent agency or provider supplies a service, the supplier, contracting party, payment recipient and settlement process must be disclosed and approved for that booking.</p>
-          <p className="mt-4 text-sm text-amber-100">Marketplace checkout, third-party collection and provider settlement are not implemented or enabled here. Separate written Razorpay approval and compliance confirmation are required before adding this flow.</p>
+          <p className="mt-4 text-sm text-neutral-400">This website does not collect payments for independent-provider services. The supplier and payment terms are confirmed for each booking before you accept it.</p>
         </section>
       </div>
 
@@ -59,7 +59,7 @@ const Pricing = () => {
         </form>
       </section>
 
-      <p className="text-sm text-neutral-500">Read our <Link to="/refund-cancellation">Refund & Cancellation Policy</Link> and <Link to="/digital-service-delivery">Digital Service Delivery Policy</Link>. Both are marked for owner approval.</p>
+      <p className="text-sm text-neutral-500">Read our <Link to="/refund-cancellation">Refund & Cancellation Policy</Link> and <Link to="/digital-service-delivery">Digital Service Delivery Policy</Link>.</p>
     </SitePageLayout>
   );
 };

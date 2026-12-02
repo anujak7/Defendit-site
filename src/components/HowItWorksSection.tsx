@@ -37,7 +37,7 @@ const HowItWorksSection = () => (
             <li>Product scope, subscription price, billing and renewal terms are confirmed in the applicable order or agreement.</li>
             <li>Account creation, activation, onboarding and support are arranged under the confirmed subscription terms.</li>
           </ol>
-          <div className="mt-7 rounded-xl border border-amber-700/60 bg-amber-950/30 p-4 text-sm leading-relaxed text-amber-100"><strong>OWNER REVIEW REQUIRED:</strong> Product modules, activation process, support channel and billing cadence have not been supplied for confirmation.</div>
+          <p className="mt-7 text-sm leading-relaxed text-neutral-500">Product scope, activation steps, billing and support terms are provided with the subscription offer before access or payment.</p>
         </div>
       </div>
     </div>

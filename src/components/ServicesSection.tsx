@@ -19,9 +19,7 @@ const ServicesSection = () => (
         <p className="text-lg leading-relaxed text-neutral-400">Tell us what you need and where. Defendit will check the service scope, location and availability, then share a quotation and the supplier details for your review.</p>
       </div>
 
-      <div className="mb-8 rounded-2xl border border-amber-700/60 bg-amber-950/30 p-5 text-sm leading-relaxed text-amber-100">
-        <strong>OWNER REVIEW REQUIRED:</strong> These request categories appeared in earlier website copy. The owner must confirm which categories are currently supplied, service locations, licensing details and provider arrangements before this list is treated as a final service catalogue.
-      </div>
+      <p className="mx-auto mb-8 max-w-3xl text-center text-sm leading-relaxed text-neutral-500">Enquiries may relate to the categories below. Service scope and availability depend on location, date and requirements; each booking is confirmed individually.</p>
 
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {categories.map(({ icon: Icon, title }) => (

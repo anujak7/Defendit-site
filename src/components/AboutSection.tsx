@@ -12,7 +12,7 @@ const AboutSection = () => (
         <article className="rounded-2xl border border-neutral-800 bg-neutral-900/50 p-8">
           <Building2 className="mb-5 h-9 w-9 text-white" />
           <h3 className="mb-3 text-xl font-semibold text-white">B2B SaaS and digital solutions</h3>
-          <p className="leading-relaxed text-neutral-400">Security management software and digital solutions for businesses and security agencies. Specific modules, subscription terms, activation and support arrangements require owner confirmation before being presented as product commitments.</p>
+          <p className="leading-relaxed text-neutral-400">Security management software and digital solutions for businesses and security agencies. Product capabilities, subscription terms, activation and support arrangements are explained before a subscription begins.</p>
         </article>
         <article className="rounded-2xl border border-neutral-800 bg-neutral-900/50 p-8">
           <Shield className="mb-5 h-9 w-9 text-white" />
