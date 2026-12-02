@@ -1,77 +1,28 @@
-import { ShieldCheck, Users, Zap } from "lucide-react";
+import { Building2, Shield, Users } from "lucide-react";
 
-const AboutSection = () => {
-  return (
-    <section
-      id="about"
-      className="py-24 bg-neutral-950 border-t border-neutral-800"
-    >
-      <div className="container mx-auto px-6 lg:px-8">
-
-        {/* HEADER */}
-        <div className="max-w-3xl mb-16">
-          <span className="inline-block mb-4 px-4 py-2 rounded-full bg-neutral-900 text-neutral-300 text-sm">
-            About Defendit
-          </span>
-
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-6">
-            Redefining On-Demand
-            <br />
-            Personal Security in India
-          </h2>
-
-          <p className="text-neutral-400 text-lg leading-relaxed">
-            Defendit is a tech-enabled personal security platform that allows
-            individuals and organizations to instantly book verified security
-            professionals — just like booking a ride, but for protection.
-          </p>
-        </div>
-
-        {/* CONTENT GRID */}
-        <div className="grid md:grid-cols-3 gap-10">
-
-          {/* CARD 1 */}
-          <div className="rounded-2xl border border-neutral-800 bg-neutral-900/40 p-8">
-            <ShieldCheck className="h-10 w-10 text-white mb-4" />
-            <h3 className="text-xl font-semibold text-white mb-3">
-              Verified & Trusted
-            </h3>
-            <p className="text-neutral-400 leading-relaxed">
-              Every professional on Defendit undergoes identity verification,
-              background checks, and platform onboarding to ensure reliability
-              and accountability.
-            </p>
-          </div>
-
-          {/* CARD 2 */}
-          <div className="rounded-2xl border border-neutral-800 bg-neutral-900/40 p-8">
-            <Zap className="h-10 w-10 text-white mb-4" />
-            <h3 className="text-xl font-semibold text-white mb-3">
-              Instant Booking Model
-            </h3>
-            <p className="text-neutral-400 leading-relaxed">
-              We replace slow, agent-driven security processes with a real-time,
-              app-based booking system for urgent and scheduled security needs.
-            </p>
-          </div>
-
-          {/* CARD 3 */}
-          <div className="rounded-2xl border border-neutral-800 bg-neutral-900/40 p-8">
-            <Users className="h-10 w-10 text-white mb-4" />
-            <h3 className="text-xl font-semibold text-white mb-3">
-              Dual-App Ecosystem
-            </h3>
-            <p className="text-neutral-400 leading-relaxed">
-              Defendit operates with separate apps for customers and security
-              professionals — enabling transparency, fair earnings, and service
-              quality at scale.
-            </p>
-          </div>
-
-        </div>
+const AboutSection = () => (
+  <section id="about" className="border-t border-neutral-800 bg-neutral-950 py-24">
+    <div className="container mx-auto px-6 lg:px-8">
+      <div className="mb-14 max-w-3xl">
+        <span className="mb-4 inline-block rounded-full bg-neutral-900 px-4 py-2 text-sm text-neutral-300">About Defendit</span>
+        <h2 className="mb-5 text-3xl font-bold leading-tight text-white sm:text-4xl">One company, two distinct security verticals</h2>
+        <p className="text-lg leading-relaxed text-neutral-400">Defendit is the brand of Scouteral Private Limited, an India-based business with B2B security software and professional security service offerings. Each has its own scope, confirmation process and commercial terms.</p>
       </div>
-    </section>
-  );
-};
+      <div className="grid gap-6 md:grid-cols-2">
+        <article className="rounded-2xl border border-neutral-800 bg-neutral-900/50 p-8">
+          <Building2 className="mb-5 h-9 w-9 text-white" />
+          <h3 className="mb-3 text-xl font-semibold text-white">B2B SaaS and digital solutions</h3>
+          <p className="leading-relaxed text-neutral-400">Security management software and digital solutions for businesses and security agencies. Specific modules, subscription terms, activation and support arrangements require owner confirmation before being presented as product commitments.</p>
+        </article>
+        <article className="rounded-2xl border border-neutral-800 bg-neutral-900/50 p-8">
+          <Shield className="mb-5 h-9 w-9 text-white" />
+          <h3 className="mb-3 text-xl font-semibold text-white">On-demand security services</h3>
+          <p className="leading-relaxed text-neutral-400">Customers may send a request for professional security services. The service provider, coverage, availability, price and booking are confirmed individually before a service is treated as booked.</p>
+        </article>
+      </div>
+      <p className="mt-8 flex items-start gap-3 text-sm leading-relaxed text-neutral-500"><Users className="mt-0.5 h-5 w-5 shrink-0" />For a service supplied by an independent agency or provider, the booking confirmation must identify the supplier and explain the applicable contracting and payment relationship.</p>
+    </div>
+  </section>
+);
 
 export default AboutSection;

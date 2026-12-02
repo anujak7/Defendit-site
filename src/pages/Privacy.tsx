@@ -1,180 +1,66 @@
-import Navbar from "@/components/Navbar";
-import CTASection from "@/components/CTASection";
-import Footer from "@/components/Footer";
+import SitePageLayout from "@/components/SitePageLayout";
+import { CONTACT_EMAIL, REGISTERED_OFFICE } from "@/lib/company";
 
-const Privacy = () => {
-    return (
-        <div className="min-h-screen bg-black text-white">
-            <Navbar />
-            <div className="pt-32 container mx-auto px-6 mb-24">
-                <div className="max-w-4xl mx-auto space-y-10">
+const Privacy = () => (
+  <SitePageLayout title="Privacy Policy" description="Draft explanation of personal information used for Defendit website enquiries, SaaS accounts and security service requests." ownerReview>
+    <section className="space-y-4">
+      <h2>1. Who is responsible</h2>
+      <p>Defendit is the brand of Scouteral Private Limited, India. Registered office: <strong>{REGISTERED_OFFICE}</strong>. This draft policy must be reviewed against the company’s actual data practices, vendors, retention periods and applicable Indian law before publication as final policy.</p>
+    </section>
 
-                    {/* HEADER */}
-                    <div className="space-y-3">
-                        <h1 className="text-4xl font-bold">Privacy Policy – Defendit</h1>
-                        {/* <p className="text-neutral-400">
-                            Effective Date: January 2025<br />
-                            Last Updated: January 2025
-                        </p> */}
-                    </div>
+    <section className="space-y-4">
+      <h2>2. Information this website and the services may use</h2>
+      <ul>
+        <li><strong>Identity and contact details:</strong> name, business email, phone number and information included in an enquiry.</li>
+        <li><strong>Business account information:</strong> organisation name, role, account identifiers and information needed to administer a SaaS subscription.</li>
+        <li><strong>Security booking information:</strong> requested service, location, schedule, operational requirements and communications needed to assess or fulfil a request.</li>
+        <li><strong>SaaS account and usage information:</strong> account setup details and product usage or diagnostic information needed to provide and maintain the software. Exact data fields and logs require owner confirmation.</li>
+        <li><strong>Payment status and transaction references:</strong> records needed to reconcile an invoice or confirm payment status, when a payment flow is approved and used.</li>
+        <li><strong>Website technical and analytics information:</strong> the site uses Vercel Analytics. Exact event fields, retention and any associated vendor processing need confirmation before this policy is final.</li>
+      </ul>
+      <p>The current enquiry form does not request card details. This policy does not claim that Defendit collects or stores card numbers or CVVs. If a payment gateway is later approved, its data handling and the company’s own records must be described accurately.</p>
+    </section>
 
-                    {/* INTRO */}
-                    <p className="text-neutral-300 leading-relaxed">
-                        Defendit (“Defendit”, “we”, “our”, or “us”) is committed to protecting the privacy and personal information of its users. This Privacy Policy explains how we collect, use, store, share, and safeguard information when you access or use the Defendit website, mobile applications, and related services (collectively, the “Platform”).
-                        <br /><br />
-                        By accessing or using Defendit, you agree to the practices described in this Privacy Policy.
-                    </p>
+    <section className="space-y-4">
+      <h2>3. Why information is used</h2>
+      <ul>
+        <li>Respond to software, service, pricing and support enquiries.</li>
+        <li>Set up and administer business accounts and subscription access under agreed terms.</li>
+        <li>Assess service location, scope and availability and coordinate a confirmed booking.</li>
+        <li>Maintain payment status and transaction references for an approved direct payment flow.</li>
+        <li>Protect the website and accounts, troubleshoot issues, and meet legal or accounting obligations.</li>
+      </ul>
+      <p>Final purposes, lawful basis or consent language, and required notices must be checked by the owner and counsel against actual processing.</p>
+    </section>
 
-                    {/* SECTION 1 */}
-                    <section className="space-y-4">
-                        <h2 className="text-2xl font-semibold">1. Information We Collect</h2>
+    <section className="space-y-4">
+      <h2>4. When information may be shared</h2>
+      <p>Information may be shared with personnel or service providers who need it to respond to an enquiry, operate the SaaS, host or secure the website, process an approved payment, or meet a legal requirement.</p>
+      <p>For a security service request that may be fulfilled by an independent provider, only relevant contact and booking details should be shared as needed to assess or fulfil the request. The provider identity, information shared and applicable relationship should be disclosed before the booking is confirmed. Any third-party collection or settlement flow is not enabled by this website.</p>
+      <p>Hosting, analytics, support and payment vendors, their locations, roles and retention periods are <strong>[OWNER MUST CONFIRM]</strong>. No unconfirmed confidentiality or data-protection agreement is represented here.</p>
+    </section>
 
-                        <div className="space-y-2">
-                            <h3 className="text-xl font-medium text-white">1.1 Information You Provide</h3>
-                            <p className="text-neutral-300">We may collect the following information when you register, book services, or communicate with us:</p>
-                            <ul className="list-disc list-inside text-neutral-300 space-y-1 ml-4">
-                                <li>Full name</li>
-                                <li>Mobile number and email address</li>
-                                <li>Location and address details</li>
-                                <li>Booking details and service requirements</li>
-                                <li>Communication records with customer support</li>
-                            </ul>
-                        </div>
+    <section className="space-y-4">
+      <h2>5. Retention and security</h2>
+      <p>Retention periods and deletion procedures are <strong>[OWNER APPROVAL REQUIRED]</strong>. Information should be kept only as needed for the stated purpose, applicable legal requirements and resolution of relevant disputes. The technical and organisational security measures in use must be confirmed by the company before this section makes any assurance.</p>
+    </section>
 
-                        <div className="space-y-2">
-                            <h3 className="text-xl font-medium text-white">1.2 Information Collected Automatically</h3>
-                            <p className="text-neutral-300">When you use our Platform, we may automatically collect:</p>
-                            <ul className="list-disc list-inside text-neutral-300 space-y-1 ml-4">
-                                <li>IP address</li>
-                                <li>Device information (browser, OS, device type)</li>
-                                <li>Usage data (pages visited, time spent, interactions)</li>
-                                <li>Cookies and similar tracking technologies</li>
-                            </ul>
-                        </div>
+    <section className="space-y-4">
+      <h2>6. Your requests and choices</h2>
+      <p>Subject to applicable law and verification, you may contact the company to request access to, correction of, or deletion of personal information, or to raise a privacy concern. The response process, identity checks and any applicable exceptions require owner and counsel review.</p>
+      <p>Privacy contact: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+    </section>
 
-                        <div className="space-y-2">
-                            <h3 className="text-xl font-medium text-white">1.3 Information of Security Professionals</h3>
-                            <p className="text-neutral-300">For security professionals onboarded on Defendit, we may additionally collect:</p>
-                            <ul className="list-disc list-inside text-neutral-300 space-y-1 ml-4">
-                                <li>Government-issued identity details</li>
-                                <li>Background verification information</li>
-                                <li>Professional certifications and experience</li>
-                                <li>Bank or payout-related details</li>
-                            </ul>
-                        </div>
-                    </section>
+    <section className="space-y-4">
+      <h2>7. Children and third-party websites</h2>
+      <p>The company’s age-related practices and any limitations on who may submit an enquiry are <strong>[OWNER MUST CONFIRM]</strong>. External websites linked from this site have their own privacy terms.</p>
+    </section>
 
-                    {/* SECTION 2 */}
-                    <section className="space-y-4">
-                        <h2 className="text-2xl font-semibold">2. How We Use Your Information</h2>
-                        <p className="text-neutral-300">We use the collected information to:</p>
-                        <ul className="list-disc list-inside text-neutral-300 space-y-2">
-                            <li>Facilitate and manage security service bookings</li>
-                            <li>Verify identities and maintain platform safety</li>
-                            <li>Communicate booking updates and service information</li>
-                            <li>Improve platform functionality and user experience</li>
-                            <li>Prevent fraud, misuse, and unauthorized access</li>
-                            <li>Comply with legal and regulatory requirements</li>
-                        </ul>
-                    </section>
-
-                    {/* SECTION 3 */}
-                    <section className="space-y-4">
-                        <h2 className="text-2xl font-semibold">3. Information Sharing & Disclosure</h2>
-                        <p className="text-neutral-300">Defendit does not sell or rent personal data.<br />We may share information only in the following cases:</p>
-                        <ul className="list-disc list-inside text-neutral-300 space-y-2">
-                            <li>With verified security professionals to fulfill bookings</li>
-                            <li>With trusted third-party service providers (hosting, analytics, payment processing)</li>
-                            <li>When required by law, court order, or government authority</li>
-                            <li>To protect the rights, safety, or integrity of Defendit, users, or professionals</li>
-                        </ul>
-                        <p className="text-neutral-300">All third parties are bound by confidentiality and data protection obligations.</p>
-                    </section>
-
-                    {/* SECTION 4 */}
-                    <section className="space-y-4">
-                        <h2 className="text-2xl font-semibold">4. Data Security</h2>
-                        <p className="text-neutral-300">We implement industry-standard technical and organizational measures to safeguard data, including:</p>
-                        <ul className="list-disc list-inside text-neutral-300 space-y-2">
-                            <li>Secure servers and encrypted communication</li>
-                            <li>Restricted internal access to personal data</li>
-                            <li>Regular monitoring and security updates</li>
-                        </ul>
-                        <p className="text-neutral-300">While we strive to protect user data, no system can guarantee absolute security.</p>
-                    </section>
-
-                    {/* SECTION 5 */}
-                    <section className="space-y-4">
-                        <h2 className="text-2xl font-semibold">5. Data Retention</h2>
-                        <p className="text-neutral-300">We retain personal information only as long as necessary to:</p>
-                        <ul className="list-disc list-inside text-neutral-300 space-y-2">
-                            <li>Provide services</li>
-                            <li>Meet legal, regulatory, or compliance obligations</li>
-                            <li>Resolve disputes and enforce agreements</li>
-                        </ul>
-                        <p className="text-neutral-300">When no longer required, data is securely deleted or anonymized.</p>
-                    </section>
-
-                    {/* SECTION 6 */}
-                    <section className="space-y-4">
-                        <h2 className="text-2xl font-semibold">6. Your Rights</h2>
-                        <p className="text-neutral-300">You have the right to:</p>
-                        <ul className="list-disc list-inside text-neutral-300 space-y-2">
-                            <li>Access and review your personal information</li>
-                            <li>Request correction or updates to your data</li>
-                            <li>Request deletion of your account and personal data (subject to legal requirements)</li>
-                            <li>Withdraw consent for non-essential communications</li>
-                        </ul>
-                        <p className="text-neutral-300">Requests can be made by contacting us at <a href="mailto:support@defendit.in" className="text-blue-400 hover:text-blue-300">support@defendit.in</a>.</p>
-                    </section>
-
-                    {/* SECTION 7 */}
-                    <section className="space-y-4">
-                        <h2 className="text-2xl font-semibold">7. Cookies & Tracking Technologies</h2>
-                        <p className="text-neutral-300">Defendit uses cookies to:</p>
-                        <ul className="list-disc list-inside text-neutral-300 space-y-2">
-                            <li>Improve site performance</li>
-                            <li>Analyze traffic and usage patterns</li>
-                            <li>Enhance user experience</li>
-                        </ul>
-                        <p className="text-neutral-300">You may disable cookies through your browser settings, though some features may not function properly.</p>
-                    </section>
-
-                    {/* SECTION 8 */}
-                    <section className="space-y-4">
-                        <h2 className="text-2xl font-semibold">8. Third-Party Links</h2>
-                        <p className="text-neutral-300">Our Platform may contain links to third-party websites. Defendit is not responsible for the privacy practices or content of such external sites.</p>
-                    </section>
-
-                    {/* SECTION 9 */}
-                    <section className="space-y-4">
-                        <h2 className="text-2xl font-semibold">9. Children’s Privacy</h2>
-                        <p className="text-neutral-300">Defendit does not knowingly collect personal information from individuals under the age of 18. If such data is identified, it will be removed promptly.</p>
-                    </section>
-
-                    {/* SECTION 10 */}
-                    <section className="space-y-4">
-                        <h2 className="text-2xl font-semibold">10. Changes to This Privacy Policy</h2>
-                        <p className="text-neutral-300">We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date. Continued use of the Platform constitutes acceptance of the updated policy.</p>
-                    </section>
-
-                    {/* SECTION 11 contacts */}
-                    <section className="space-y-4">
-                        <h2 className="text-2xl font-semibold">11. Contact Us</h2>
-                        <p className="text-neutral-300">For questions, concerns, or requests regarding this Privacy Policy, please contact:</p>
-                        <div className="text-neutral-300 mt-2">
-                            <p className="font-semibold text-white">Defendit</p>
-                            <p>📍 Gurugram, Haryana, India</p>
-                            <p>📧 <a href="mailto:support@defendit.in" className="text-blue-400 hover:text-blue-300">support@defendit.in</a></p>
-                        </div>
-                    </section>
-
-                </div>
-            </div>
-            <CTASection />
-            <Footer />
-        </div>
-    );
-};
+    <section className="space-y-4">
+      <h2>8. Updates and applicable law</h2>
+      <p>This policy may be updated when the company’s data practices or applicable requirements change. The final effective date, notice process and any grievance contact are <strong>[OWNER MUST PROVIDE / APPROVE]</strong>. This policy is intended to operate subject to applicable laws of India and requires legal review before publication.</p>
+    </section>
+  </SitePageLayout>
+);
 
 export default Privacy;

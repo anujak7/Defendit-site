@@ -1,164 +1,65 @@
-import {
-  Facebook,
-  Twitter,
-  Instagram,
-  Linkedin,
-  Mail,
-  MapPin,
-} from "lucide-react";
+import { Linkedin, Mail, MapPin, Phone } from "lucide-react";
 import defenditLogo from "@/assets/defendit-logo.png";
+import { CONTACT_EMAIL, CONTACT_PHONE, REGISTERED_OFFICE, SUPPORT_HOURS } from "@/lib/company";
 
-const Footer = () => {
-  return (
-    <footer className="bg-neutral-950 border-t border-neutral-800">
-      <div className="container mx-auto px-6 lg:px-8 py-16">
+const companyLinks = [
+  { label: "About Us", href: "/about" },
+  { label: "Platform / SaaS Solutions", href: "/platform" },
+  { label: "Professional Security Services", href: "/services" },
+  { label: "Pricing / Request a Quote", href: "/pricing" },
+  { label: "Contact Us", href: "/contact" },
+];
 
-        {/* TOP GRID */}
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
+const legalLinks = [
+  { label: "Terms & Conditions", href: "/terms" },
+  { label: "Privacy Policy", href: "/privacy" },
+  { label: "Refund & Cancellation Policy", href: "/refund-cancellation" },
+  { label: "Shipping / Digital Service Delivery", href: "/digital-service-delivery" },
+];
 
-          {/* BRAND */}
-          <div className="space-y-4">
-            <img
-              src={defenditLogo}
-              alt="Defendit"
-              className="h-20 md:h-24 w-auto drop-shadow-[0_0_8px_rgba(255,255,255,0.15)] opacity-95"
-            />
-            <p className="text-neutral-400 text-sm leading-relaxed">
-              Defendit is an on-demand professional security platform enabling
-              instant booking of verified bodyguards, bouncers, and security
-              personnel across India.
-            </p>
-          </div>
-
-          {/* SERVICES */}
-          <div>
-            <h4 className="text-white font-semibold mb-4">Services</h4>
-            <ul className="space-y-3 text-sm text-neutral-400">
-              <li>Personal Bodyguards</li>
-              <li>Event Security</li>
-              <li>VIP Protection</li>
-              <li>Corporate Security</li>
-              <li>Visitor & Escort Services</li>
-            </ul>
-          </div>
-
-          {/* COMPANY */}
-          <div>
-            <h4 className="text-white font-semibold mb-4">Company</h4>
-            <ul className="space-y-3 text-sm text-neutral-400">
-              <li>
-                <a href="/about" className="hover:text-white transition">About Us</a>
-              </li>
-              <li>
-                <a href="/trust" className="hover:text-white transition">Trust & Compliance</a>
-              </li>
-              <li>
-                <a href="/terms" className="hover:text-white transition">Terms of Service</a>
-              </li>
-              <li>
-                <a href="/privacy" className="hover:text-white transition">Privacy Policy</a>
-              </li>
-            </ul>
-          </div>
-
-          {/* CONTACT */}
-          <div>
-            <h4 className="text-white font-semibold mb-4">Contact</h4>
-
-            <div className="space-y-4 text-sm text-neutral-400">
-
-              <div className="flex gap-3 items-start">
-                <MapPin className="h-4 w-4 mt-1 text-neutral-500" />
-                <span>Gurugram, Haryana, India</span>
-              </div>
-
-              <div className="flex gap-3 items-start">
-                <Mail className="h-4 w-4 mt-1 text-neutral-500" />
-                <span>support@defendit.in</span>
-              </div>
-
-              <div className="flex gap-3 items-start">
-                <span className="text-neutral-500 mt-[2px]">📞</span>
-                <span>+91 73558 41215</span>
-              </div>
-
-            </div>
-          </div>
-        </div>
-
-        {/* DIVIDER */}
-        <div className="mt-14 border-t border-neutral-800 pt-8
-          flex flex-col md:flex-row items-center justify-between gap-6">
-
-          {/* COPYRIGHT */}
-          <p className="text-sm text-neutral-500">
-            © 2026 SCOUTRL Pvt. Ltd. All rights reserved.
+const Footer = () => (
+  <footer className="border-t border-neutral-800 bg-neutral-950">
+    <div className="container mx-auto px-6 py-14 lg:px-8">
+      <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 xl:grid-cols-4">
+        <div className="space-y-4">
+          <img src={defenditLogo} alt="Defendit" className="h-20 w-auto opacity-95" />
+          <p className="text-sm leading-relaxed text-neutral-400">
+            Defendit is the brand of Scouteral Private Limited, offering B2B security management software and digital solutions, alongside professional security service requests.
           </p>
-
-          {/* SOCIALS */}
-          <div className="flex gap-4">
-            <a
-              href="#"
-              className="h-10 w-10 rounded-full bg-neutral-900
-              flex items-center justify-center
-              hover:bg-white hover:text-black transition"
-            >
-              <Facebook className="h-4 w-4" />
-            </a>
-
-            <a
-              href="#"
-              className="h-10 w-10 rounded-full bg-neutral-900
-              flex items-center justify-center
-              hover:bg-white hover:text-black transition"
-            >
-              <Twitter className="h-4 w-4" />
-            </a>
-
-            <a
-              href="#"
-              className="h-10 w-10 rounded-full bg-neutral-900
-              flex items-center justify-center
-              hover:bg-white hover:text-black transition"
-            >
-              <Instagram className="h-4 w-4" />
-            </a>
-
-            {/* LINKEDIN – ACTIVE */}
-            <a
-              href="https://www.linkedin.com/company/defendit.in/?viewAsMember=true"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="h-10 w-10 rounded-full bg-neutral-900
-              flex items-center justify-center
-              hover:bg-white hover:text-black transition"
-            >
-              <Linkedin className="h-4 w-4" />
-            </a>
-          </div>
-
-          {/* LEGAL */}
-          <div className="flex gap-6 text-sm text-neutral-500">
-            {/* Duplicate links removed as requested to be in main list, but user said "acc to website" so maybe keep bottom ones? 
-                 The user said: "add these allso in footer ... and remove Careers Partners Blog". 
-                 It seems they want the main vertical list to have these. 
-                 I'll remove the bottom right ones if they are redundant, or just point them to the same place. 
-                 The request "add these allso in footer" implies the vertical list. 
-                 Let's keep the bottom bar simple or remove the links if they are duplicates. 
-                 I'll keep them but point them correctly for now.
-             */}
-            <a href="/privacy" className="hover:text-white transition">
-              Privacy Policy
-            </a>
-            <a href="/terms" className="hover:text-white transition">
-              Terms of Service
-            </a>
-          </div>
         </div>
 
+        <div>
+          <h2 className="mb-4 font-semibold text-white">Explore</h2>
+          <ul className="space-y-3 text-sm text-neutral-400">
+            {companyLinks.map((link) => <li key={link.href}><a href={link.href} className="transition hover:text-white">{link.label}</a></li>)}
+          </ul>
+        </div>
+
+        <div>
+          <h2 className="mb-4 font-semibold text-white">Policies</h2>
+          <ul className="space-y-3 text-sm text-neutral-400">
+            {legalLinks.map((link) => <li key={link.href}><a href={link.href} className="transition hover:text-white">{link.label}</a></li>)}
+          </ul>
+        </div>
+
+        <div>
+          <h2 className="mb-4 font-semibold text-white">Contact</h2>
+          <div className="space-y-4 text-sm text-neutral-400">
+            <p className="flex items-start gap-3"><MapPin className="mt-1 h-4 w-4 shrink-0 text-neutral-500" /><span>Registered office: {REGISTERED_OFFICE}</span></p>
+            <p className="flex items-start gap-3"><Mail className="mt-1 h-4 w-4 shrink-0 text-neutral-500" /><a href={`mailto:${CONTACT_EMAIL}`} className="transition hover:text-white">{CONTACT_EMAIL}</a></p>
+            <p className="flex items-start gap-3"><Phone className="mt-1 h-4 w-4 shrink-0 text-neutral-500" /><span>Phone: <a href={`tel:${CONTACT_PHONE}`} className="transition hover:text-white">{CONTACT_PHONE}</a><br />Support hours: {SUPPORT_HOURS}</span></p>
+          </div>
+        </div>
       </div>
-    </footer>
-  );
-};
+
+      <div className="mt-12 flex flex-col items-center justify-between gap-5 border-t border-neutral-800 pt-7 sm:flex-row">
+        <p className="text-sm text-neutral-500">© {new Date().getFullYear()} Scouteral Private Limited. All rights reserved.</p>
+        <a href="https://www.linkedin.com/company/defendit.in/?viewAsMember=true" target="_blank" rel="noopener noreferrer" aria-label="Defendit on LinkedIn" className="flex h-10 w-10 items-center justify-center rounded-full bg-neutral-900 transition hover:bg-white hover:text-black">
+          <Linkedin className="h-4 w-4" />
+        </a>
+      </div>
+    </div>
+  </footer>
+);
 
 export default Footer;

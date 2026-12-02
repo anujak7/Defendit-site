@@ -15,6 +15,10 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Terms from "./pages/Terms";
 import Privacy from "./pages/Privacy";
+import Platform from "./pages/Platform";
+import Pricing from "./pages/Pricing";
+import RefundPolicy from "./pages/RefundPolicy";
+import DigitalServiceDelivery from "./pages/DigitalServiceDelivery";
 
 const queryClient = new QueryClient();
 
@@ -28,12 +32,21 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/login" element={<Login />} />
           <Route path="/services" element={<Services />} />
+          <Route path="/professional-security-services" element={<Services />} />
+          <Route path="/platform" element={<Platform />} />
+          <Route path="/saas-solutions" element={<Platform />} />
+          <Route path="/pricing" element={<Pricing />} />
+          <Route path="/request-quote" element={<Pricing />} />
           <Route path="/how-it-works" element={<HowItWorks />} />
           <Route path="/trust" element={<Trust />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/terms" element={<Terms />} />
           <Route path="/privacy" element={<Privacy />} />
+          <Route path="/refund-cancellation" element={<RefundPolicy />} />
+          <Route path="/refund-policy" element={<RefundPolicy />} />
+          <Route path="/digital-service-delivery" element={<DigitalServiceDelivery />} />
+          <Route path="/shipping-policy" element={<DigitalServiceDelivery />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

@@ -1,135 +1,54 @@
-import { Shield, Users, Star, Car, Building, Calendar } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Building2, CalendarDays, Car, Shield, Star, Users } from "lucide-react";
+import { Link } from "react-router-dom";
 
-const services = [
-  {
-    icon: Shield,
-    title: "Bodyguard Protection",
-    description:
-      "Personal security professionals trained in close protection, threat assessment, and emergency response.",
-    features: ["24/7 Personal Protection", "Threat Assessment", "Secure Transportation"],
-    popular: true,
-  },
-  {
-    icon: Users,
-    title: "Event Bouncers",
-    description:
-      "Professional crowd control and security for clubs, parties, and private events of any size.",
-    features: ["Crowd Management", "ID Verification", "Conflict Resolution"],
-  },
-  {
-    icon: Star,
-    title: "VIP Protection",
-    description:
-      "Executive protection for high-profile individuals, celebrities, and business leaders.",
-    features: ["Discreet Service", "Advance Planning", "Global Coverage"],
-  },
-  {
-    icon: Car,
-    title: "Secure Transport",
-    description:
-      "Security escorts for safe transportation of valuables and VIPs.",
-    features: ["Armored Vehicles", "Route Planning", "GPS Tracking"],
-  },
-  {
-    icon: Building,
-    title: "Corporate Security",
-    description:
-      "Comprehensive security solutions for offices and enterprises.",
-    features: ["Access Control", "Surveillance", "Security Audits"],
-  },
-  {
-    icon: Calendar,
-    title: "Event Security",
-    description:
-      "Full-scale security for concerts, conferences, weddings, and events.",
-    features: ["Crowd Control", "Emergency Planning", "VIP Handling"],
-  },
+const categories = [
+  { icon: Shield, title: "Personal / bodyguard protection" },
+  { icon: Users, title: "Event security / bouncer services" },
+  { icon: Star, title: "VIP / executive protection" },
+  { icon: Car, title: "Transport / escort services" },
+  { icon: Building2, title: "Corporate or site security" },
+  { icon: CalendarDays, title: "Other professional security needs" },
 ];
 
-const ServicesSection = () => {
-  return (
-    <section id="services" className="py-28 bg-black">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-
-        {/* HEADER */}
-        <div className="text-center max-w-3xl mx-auto mb-20">
-          <span className="inline-block px-5 py-2 rounded-full bg-white text-black text-sm font-semibold mb-4">
-            Our Services
-          </span>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6">
-            Complete Security Solutions
-          </h2>
-          <p className="text-gray-400 text-lg">
-            Premium on-demand security services designed for individuals,
-            events, and enterprises.
-          </p>
-        </div>
-
-        {/* GRID */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
-          {services.map((service, index) => (
-            <div
-              key={index}
-              className={`service-card service-glow relative rounded-3xl
-              bg-neutral-950 border border-neutral-800 p-8
-              hover:border-white/30`}
-            >
-              {/* POPULAR BADGE */}
-              {service.popular && (
-                <div className="absolute -top-4 left-1/2 -translate-x-1/2
-                  px-4 py-1 rounded-full text-xs font-semibold
-                  bg-white text-black shadow-lg">
-                  MOST POPULAR
-                </div>
-              )}
-
-              {/* ICON */}
-              <div className="mb-6">
-                <div className="h-14 w-14 rounded-2xl bg-neutral-900
-                  flex items-center justify-center
-                  transition-all duration-300
-                  group-hover:rotate-6">
-                  <service.icon className="h-7 w-7 text-white" />
-                </div>
-              </div>
-
-              {/* TITLE */}
-              <h3 className="text-xl font-semibold text-white mb-3">
-                {service.title}
-              </h3>
-
-              {/* DESC */}
-              <p className="text-gray-400 mb-6 leading-relaxed">
-                {service.description}
-              </p>
-
-              {/* FEATURES */}
-              <ul className="space-y-2 mb-8">
-                {service.features.map((feature, idx) => (
-                  <li key={idx} className="text-sm text-gray-400 flex gap-2">
-                    <span className="text-white">•</span> {feature}
-                  </li>
-                ))}
-              </ul>
-
-              {/* CTA */}
-              <Button
-                className={`w-full rounded-full py-5
-                ${service.popular
-                  ? "bg-white text-black hover:bg-gray-200"
-                  : "bg-neutral-900 text-white hover:bg-white hover:text-black"
-                } transition-all`}
-              >
-                Book Now
-              </Button>
-            </div>
-          ))}
-        </div>
-
+const ServicesSection = () => (
+  <section id="services" className="bg-black py-24">
+    <div className="container mx-auto px-6 lg:px-8">
+      <div className="mx-auto mb-14 max-w-3xl text-center">
+        <span className="mb-4 inline-block rounded-full bg-white px-5 py-2 text-sm font-semibold text-black">Professional security services</span>
+        <h1 className="mb-5 text-3xl font-bold text-white sm:text-4xl lg:text-5xl">Request a service assessment</h1>
+        <p className="text-lg leading-relaxed text-neutral-400">Tell us what you need and where. Defendit will check the service scope, location and availability, then share a quotation and the supplier details for your review.</p>
       </div>
-    </section>
-  );
-};
+
+      <div className="mb-8 rounded-2xl border border-amber-700/60 bg-amber-950/30 p-5 text-sm leading-relaxed text-amber-100">
+        <strong>OWNER REVIEW REQUIRED:</strong> These request categories appeared in earlier website copy. The owner must confirm which categories are currently supplied, service locations, licensing details and provider arrangements before this list is treated as a final service catalogue.
+      </div>
+
+      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {categories.map(({ icon: Icon, title }) => (
+          <article key={title} className="rounded-2xl border border-neutral-800 bg-neutral-950 p-7">
+            <Icon className="mb-4 h-8 w-8 text-white" />
+            <h2 className="mb-3 text-lg font-semibold text-white">{title}</h2>
+            <p className="text-sm leading-relaxed text-neutral-400">Ask whether this service is available for your location and requested date. A request does not confirm a booking.</p>
+          </article>
+        ))}
+      </div>
+
+      <div className="mt-12 rounded-2xl border border-neutral-800 bg-neutral-900/40 p-7 text-neutral-300">
+        <h2 className="mb-3 text-xl font-semibold text-white">Request and confirmation process</h2>
+        <ol className="list-decimal space-y-2 pl-5 leading-relaxed">
+          <li>Share the service type, location, dates and requirements.</li>
+          <li>Defendit checks whether the requested service can be arranged in that location and period.</li>
+          <li>You receive the proposed scope, price, supplier identity and applicable terms for review.</li>
+          <li>The service is booked only after you accept the written confirmation.</li>
+        </ol>
+        <p className="mt-4 text-sm text-neutral-500">No service coverage, response time, price or fulfilment is guaranteed until confirmed in writing.</p>
+      </div>
+
+      <div className="mt-10 text-center">
+        <Link to="/pricing" className="inline-flex rounded-full bg-white px-7 py-4 font-semibold text-black transition hover:bg-neutral-200">Pricing / Request a Quote</Link>
+      </div>
+    </div>
+  </section>
+);
 
 export default ServicesSection;

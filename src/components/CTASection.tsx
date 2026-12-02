@@ -1,21 +1,12 @@
 import { ArrowRight } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
 
-const CTASection = () => {
-  return (
-    <section className="py-24 bg-black text-center">
-      <h2 className="text-4xl font-bold text-white mb-6">
-        Ready for Professional Protection?
-      </h2>
-      <p className="text-gray-400 mb-10">
-        Book elite security in minutes. Available 24/7.
-      </p>
-
-      <Button className="bg-white text-black px-10 py-6 rounded-full text-lg hover:bg-gray-200">
-        Book Now <ArrowRight className="inline ml-2" />
-      </Button>
-    </section>
-  );
-};
+const CTASection = () => (
+  <section className="bg-black px-6 py-20 text-center">
+    <h2 className="mb-5 text-3xl font-bold text-white sm:text-4xl">Discuss your security requirements</h2>
+    <p className="mx-auto mb-8 max-w-2xl text-neutral-400">Share whether you are looking for business software or a professional security service. Availability and scope are confirmed before any booking or payment.</p>
+    <Link to="/pricing" className="inline-flex items-center rounded-full bg-white px-8 py-4 font-semibold text-black transition hover:bg-neutral-200">Pricing / Request a Quote <ArrowRight className="ml-2 h-5 w-5" /></Link>
+  </section>
+);
 
 export default CTASection;
