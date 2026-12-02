@@ -5,7 +5,7 @@ const Privacy = () => (
   <SitePageLayout title="Privacy Policy" description="Draft explanation of personal information used for Defendit website enquiries, SaaS accounts and security service requests." ownerReview>
     <section className="space-y-4">
       <h2>1. Who is responsible</h2>
-      <p>Defendit is the brand of Scouteral Private Limited, India. Registered office: <strong>{REGISTERED_OFFICE}</strong>. This draft policy must be reviewed against the company’s actual data practices, vendors, retention periods and applicable Indian law before publication as final policy.</p>
+      <p>Defendit is the brand of Scoutrl Private Limited, India. Registered office: <strong>{REGISTERED_OFFICE}</strong>. This draft policy must be reviewed against the company’s actual data practices, vendors, retention periods and applicable Indian law before publication as final policy.</p>
     </section>
 
     <section className="space-y-4">

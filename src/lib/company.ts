@@ -1,4 +1,4 @@
-export const COMPANY_NAME = "Scouteral Private Limited";
+export const COMPANY_NAME = "Scoutrl Private Limited";
 export const BRAND_NAME = "Defendit";
 export const CONTACT_EMAIL = "info@etriqai.com";
 export const REGISTERED_OFFICE = "Gurugram, Haryana";

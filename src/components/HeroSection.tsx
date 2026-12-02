@@ -12,7 +12,7 @@ const HeroSection = () => (
           Security technology and services for businesses
         </h1>
         <p className="mx-auto max-w-xl text-lg leading-relaxed text-neutral-400 lg:mx-0">
-          Defendit by Scouteral Private Limited offers security management software and digital solutions for businesses and security agencies, alongside requests for professional security services.
+          Defendit by Scoutrl Private Limited offers security management software and digital solutions for businesses and security agencies, alongside requests for professional security services.
         </p>
         <div className="flex flex-col justify-center gap-3 sm:flex-row lg:justify-start">
           <Link to="/platform" className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-4 font-semibold text-black transition hover:bg-neutral-200">Explore the platform <Building2 className="h-4 w-4" /></Link>

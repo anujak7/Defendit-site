@@ -24,7 +24,7 @@ const Footer = () => (
         <div className="space-y-4">
           <img src={defenditLogo} alt="Defendit" className="h-20 w-auto opacity-95" />
           <p className="text-sm leading-relaxed text-neutral-400">
-            Defendit is the brand of Scouteral Private Limited, offering B2B security management software and digital solutions, alongside professional security service requests.
+            Defendit is the brand of Scoutrl Private Limited, offering B2B security management software and digital solutions, alongside professional security service requests.
           </p>
         </div>
 
@@ -53,8 +53,8 @@ const Footer = () => (
       </div>
 
       <div className="mt-12 flex flex-col items-center justify-between gap-5 border-t border-neutral-800 pt-7 sm:flex-row">
-        <p className="text-sm text-neutral-500">© {new Date().getFullYear()} Scouteral Private Limited. All rights reserved.</p>
-        <a href="https://www.linkedin.com/company/defendit.in/?viewAsMember=true" target="_blank" rel="noopener noreferrer" aria-label="Defendit on LinkedIn" className="flex h-10 w-10 items-center justify-center rounded-full bg-neutral-900 transition hover:bg-white hover:text-black">
+        <p className="text-sm text-neutral-500">© {new Date().getFullYear()} Scoutrl Private Limited. All rights reserved.</p>
+        <a href="https://www.linkedin.com/company/defendit.in" target="_blank" rel="noopener noreferrer" aria-label="Defendit on LinkedIn" title="LinkedIn" className="flex h-10 w-10 items-center justify-center rounded-full bg-neutral-900 transition hover:bg-white hover:text-black">
           <Linkedin className="h-4 w-4" />
         </a>
       </div>

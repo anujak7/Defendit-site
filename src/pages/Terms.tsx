@@ -5,7 +5,7 @@ const Terms = () => (
   <SitePageLayout title="Terms & Conditions" description="Draft terms for the Defendit website, software enquiries and professional security service requests." ownerReview>
     <section className="space-y-4">
       <h2>1. Company and scope</h2>
-      <p>Defendit is the brand of Scouteral Private Limited, an Indian company. These draft terms apply to this website and to discussions about the company’s two business verticals: (a) B2B security management software and digital solutions; and (b) professional security services requested through Defendit.</p>
+      <p>Defendit is the brand of Scoutrl Private Limited, an Indian company. These draft terms apply to this website and to discussions about the company’s two business verticals: (a) B2B security management software and digital solutions; and (b) professional security services requested through Defendit.</p>
       <p>These terms are not final until approved by the company. A signed agreement, accepted quote or booking confirmation may contain additional terms for a particular product or service.</p>
     </section>
 
@@ -36,7 +36,7 @@ const Terms = () => (
 
     <section className="space-y-4">
       <h2>4. Independent security providers and payment relationships</h2>
-      <p>Some requested services may be supplied by an independent security agency or service provider. Defendit does not claim to directly supply every service. Before a booking is accepted, the confirmation must clearly identify whether Scouteral Private Limited or the independent provider is the contracting supplier, what role Defendit performs, who receives payment, and whether any collection or settlement arrangement applies. The final contracting and payment model is <strong>[OWNER APPROVAL REQUIRED]</strong>.</p>
+      <p>Some requested services may be supplied by an independent security agency or service provider. Defendit does not claim to directly supply every service. Before a booking is accepted, the confirmation must clearly identify whether Scoutrl Private Limited or the independent provider is the contracting supplier, what role Defendit performs, who receives payment, and whether any collection or settlement arrangement applies. The final contracting and payment model is <strong>[OWNER APPROVAL REQUIRED]</strong>.</p>
       <p>This website does not implement marketplace checkout, third-party collection, split settlement or provider payouts. No independent-provider payment flow should be offered unless the owner has confirmed the relevant product permissions and compliance requirements in writing.</p>
     </section>
 

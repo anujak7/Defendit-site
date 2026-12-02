@@ -1,7 +1,7 @@
 # Defendit implementation review
 
 **Status:** Draft for owner review · **Prepared:** 2026-12-02  
-**Company:** Scouteral Private Limited · **Brand:** Defendit · **Country:** India
+**Company:** Scoutrl Private Limited · **Brand:** Defendit · **Country:** India
 
 The website changes are implemented on local branch `codex/defendit-compliance-review`. They have not been pushed or deployed. Public policy pages carry an owner-review notice and must not be treated as final company policy until the outstanding items below are resolved.
 
@@ -36,7 +36,7 @@ The privacy and consumer terms should be reviewed against current Indian law and
 
 Flow A is limited to Defendit's own SaaS subscriptions and security services directly supplied by Defendit. This codebase currently has no Razorpay checkout, payment SDK, order-creation endpoint, webhook, payment-success state, transaction capture, API credentials or environment-variable configuration.
 
-- [ ] Confirm Scouteral Private Limited's merchant account and written approval for the actual product, business categories and collection flow.
+- [ ] Confirm Scoutrl Private Limited's merchant account and written approval for the actual product, business categories and collection flow.
 - [ ] Confirm accepted terms, fee/tax/invoice details, currencies, refunds, settlement bank account and account status directly with Razorpay.
 - [ ] If international cards are needed, get the separate account/product approval for the exact Flow A use case. Standard card activation or general international-card approval must not be interpreted as approval for third-party collections or settlements. Razorpay's published material describes Route separately for linked-account transfers and excludes Route from its international-collection product list; confirm current merchant-specific eligibility with Razorpay: [Razorpay Route](https://razorpay.com/route/) and [Razorpay international collection information](https://razorpay.com/solutions/e-commerce/).
 - [ ] Before implementation, define direct-product order records and separate accounting/reconciliation for SaaS and directly supplied services.

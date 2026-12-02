@@ -21,7 +21,7 @@ const SitePageLayout = ({ title, description, children, ownerReview = false }: S
             </div>
           )}
           <header className="mb-12 space-y-4">
-            <p className="text-sm uppercase tracking-[0.2em] text-neutral-500">Defendit · Scouteral Private Limited</p>
+            <p className="text-sm uppercase tracking-[0.2em] text-neutral-500">Defendit · Scoutrl Private Limited</p>
             <h1 className="text-4xl font-bold sm:text-5xl">{title}</h1>
             {description && <p className="max-w-3xl text-lg leading-relaxed text-neutral-400">{description}</p>}
           </header>

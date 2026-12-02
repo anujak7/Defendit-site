@@ -6,7 +6,7 @@ const AboutSection = () => (
       <div className="mb-14 max-w-3xl">
         <span className="mb-4 inline-block rounded-full bg-neutral-900 px-4 py-2 text-sm text-neutral-300">About Defendit</span>
         <h2 className="mb-5 text-3xl font-bold leading-tight text-white sm:text-4xl">One company, two distinct security verticals</h2>
-        <p className="text-lg leading-relaxed text-neutral-400">Defendit is the brand of Scouteral Private Limited, an India-based business with B2B security software and professional security service offerings. Each has its own scope, confirmation process and commercial terms.</p>
+        <p className="text-lg leading-relaxed text-neutral-400">Defendit is the brand of Scoutrl Private Limited, an India-based business with B2B security software and professional security service offerings. Each has its own scope, confirmation process and commercial terms.</p>
       </div>
       <div className="grid gap-6 md:grid-cols-2">
         <article className="rounded-2xl border border-neutral-800 bg-neutral-900/50 p-8">
